@@ -11,7 +11,7 @@ This is for DEVELOPMENT purposes!
 
 ## Setup 
 
-- Clone this repo ```git@github.com:JorSanders/Docker-php.git```
+- Clone this repo ```git clone git@github.com:JorSanders/Docker-Lamp-Stack.git```
 
 - Edit the .env file
  
