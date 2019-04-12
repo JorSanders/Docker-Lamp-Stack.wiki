@@ -1,6 +1,6 @@
 # Docker Xamp/Lamp stack. With Apache and Nginx
 
-Docker running Nginx, PHP-FPM, MySQL. 
+Docker running Aparche, PHP-FPM, MySQL And Nginx. 
 
 This is for DEVELOPMENT purposes!
 
