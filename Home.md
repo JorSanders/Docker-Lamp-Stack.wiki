@@ -18,5 +18,6 @@ This is for DEVELOPMENT purposes!
 	- Set the Project Name
 	- Set the Ip
 	- Set the versions
+- Start ```docker-compose up```
 - (optional) Add entries to your /etc/hosts file
 	- ```sudo nano /etc/hosts```
