@@ -1,0 +1,22 @@
+# Docker Xamp/Lamp stack. With Apache and Nginx
+
+Docker running Nginx, PHP-FPM, MySQL. 
+
+This is for DEVELOPMENT purposes!
+
+## Install prerequisites
+
+* [Docker](https://docs.docker.com/engine/installation/)
+* [Docker Compose](https://docs.docker.com/compose/install/)
+
+## Setup 
+
+- Clone this repo ```git@github.com:JorSanders/Docker-php.git```
+
+- Edit the .env file
+ 
+	- Set the Project Name
+	- Set the Ip
+	- Set the versions
+- (optional) Add entries to your /etc/hosts file
+	- ```sudo nano /etc/hosts```
